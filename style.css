@@ -1,0 +1,15 @@
+/* Fundo escuro da marca: a parte clara da logo só aparece sobre ele. */
+/* Fonte padrão da T3Csports, servida daqui (licença em mulish-OFL.txt). Só o conjunto latino. */
+@font-face { font-family: "Mulish"; src: url("mulish.woff2") format("woff2"); font-weight: 200 1000; font-display: swap; }
+:root { color-scheme: dark; --ground: #0c292b; --text: #eaeaea; }
+body { margin: 0; padding: 40px 24px; background: var(--ground); color: var(--text); font: 1.125rem/1.5 "Mulish", system-ui, sans-serif; }
+main { max-width: 40rem; margin: 0 auto; }
+h1 { margin: 0 0 24px; font-size: 2.125rem; line-height: 1.4; }
+/* As letras descem abaixo da linha: o deslocamento alinha a base delas à do texto. */
+h1 img { width: 6.2em; max-width: 100%; height: auto; vertical-align: -0.29em; }
+a { color: var(--text); }
+a:focus-visible { outline: 2px solid var(--text); outline-offset: 3px; }
+/* No alto contraste o fundo da página muda; a logo leva o dela. */
+@media (forced-colors: active) {
+  h1 img { forced-color-adjust: none; background: var(--ground); }
+}

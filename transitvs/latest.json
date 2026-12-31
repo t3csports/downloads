@@ -1,0 +1,13 @@
+{
+  "version": "0.6.0",
+  "publishedAt": "2026-12-31T03:52:34Z",
+  "notesUrl": "https://github.com/t3csports/downloads/releases/tag/transitvs-v0.6.0",
+  "platforms": {
+    "windows-x64": {
+      "url": "https://github.com/t3csports/downloads/releases/download/transitvs-v0.6.0/transitvs.exe",
+      "sha256": "552e2db90f77c034bafaa0a588225746c16d9a3e7d499ed0bd8466c712f30dc1",
+      "zipUrl": "https://github.com/t3csports/downloads/releases/download/transitvs-v0.6.0/transitvs.zip",
+      "zipSha256": "d3f7b823fd2ed5ab5543ee56c73fb197b4bca9b41ffdd7298b9d08b7e1e97f9b"
+    }
+  }
+}
